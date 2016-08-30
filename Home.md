@@ -4,4 +4,4 @@
 4. [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息
 5. [科学上网http://t.cn/RcPVleV](http://t.cn/RcPVleV)
 6. [巴比特网 www.8btc.com](http://www.8btc.com/) 国内区块链资讯平台
-
+7. [赵余同学的知乎专栏https://www.zhihu.com/people/johnnyzhao](https://www.zhihu.com/people/johnnyzhao)，国外区块链项目的翻译
