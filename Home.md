@@ -1,6 +1,6 @@
 1. [P网https://www.poloniex.com/](https://www.poloniex.com/),全球最大的区块链资产交易平台
 2. [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘
-3. [云币网https://yunbi.com](https://yunbi.com),一个靠谱的区块链资产交易及资讯平台
+3. [云币网https://yunbi.com](https://yunbi.com),国内靠谱的区块链资产交易及资讯平台
 4. [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息
 5. [科学上网（收费）](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它
 6. [巴比特网 www.8btc.com](http://www.8btc.com/) 国内区块链资讯平台
@@ -10,3 +10,6 @@
 10. 老猫微信公众号：猫说（laomaogulu）
 11. [比特币银行https://bitcoinsand.com/](https://bitcoinsand.com/) 笑来老师担保的比特币银行，存比特币有利息
 12. 老猫推荐的比特币行情获取及自定义提醒软件 sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置
+13. [以太坊区块及交易记录查询网站https://etherscan.io/](https://etherscan.io/),DGD,ETH,第一滴血等基于以太坊开发的区块链资产均可
+14. [比特币交易记录查询网址https://blockchain.info/ ](https://blockchain.info/ )
+15. [B网地址 https://bittrex.com/ 一个区块链资产交易平台](https://bittrex.com/)
