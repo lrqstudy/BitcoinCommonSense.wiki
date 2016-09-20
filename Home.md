@@ -8,7 +8,7 @@
 8. [精通比特币中文版书籍http://zhibimo.com/read/wang-miao/mastering-bitcoin/](http://zhibimo.com/read/wang-miao/mastering-bitcoin/)，介绍比特币及区块链的原理及技术细节
 9. DGD,AMP(synereo),SC(sia)等区块链资产信息,可以通过 http://coinmarketcap.com/ 这个平台找到对应区块链资产相关介绍及官网链接
 10. 老猫微信公众号：猫说（laomaogulu）
-11. [比特币银行https://bitcoinsand.com/](https://bitcoinsand.com/) 笑来老师担保的比特币银行，存比特币有利息
+11. [比特币银行及币付宝 https://www.bifubao.com/](https://www.bifubao.com) 笑来老师担保的比特币银行,可自行操作转入bitcoinsand获取利息
 12. 老猫推荐的比特币行情获取及自定义提醒软件 sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置
 13. [以太坊区块及交易记录查询网站https://etherscan.io/](https://etherscan.io/),DGD,ETH,第一滴血等基于以太坊开发的区块链资产均可
 14. [比特币交易记录查询网址https://blockchain.info/ ](https://blockchain.info/ )
