@@ -3,7 +3,7 @@
 3. [云币网https://yunbi.com](https://yunbi.com),国内靠谱的区块链资产交易及资讯平台
 4. [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息
 5. [科学上网（收费）](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它
-6. [巴比特网 www.8btc.com](http://www.8btc.com/) 国内区块链资讯平台
+6. [比特头条 http://www.bitett.com/](http://www.bitett.com/) 国内比特币及区块链资讯平台
 7. [赵余同学的区块链项目翻译知乎专栏https://www.zhihu.com/people/johnnyzhao](https://www.zhihu.com/people/johnnyzhao)
 8. [精通比特币中文版书籍http://zhibimo.com/read/wang-miao/mastering-bitcoin/](http://zhibimo.com/read/wang-miao/mastering-bitcoin/)，介绍比特币及区块链的原理及技术细节
 9. DGD,AMP(synereo),SC(sia)等区块链资产信息,可以通过 http://coinmarketcap.com/ 这个平台找到对应区块链资产相关介绍及官网链接
