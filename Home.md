@@ -12,4 +12,4 @@
 12. 老猫推荐的比特币行情获取及自定义提醒软件 sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置
 13. [以太坊区块及交易记录查询网站https://etherscan.io/](https://etherscan.io/),DGD,ETH,第一滴血等基于以太坊开发的区块链资产均可
 14. [比特币交易记录查询网址https://blockchain.info/ ](https://blockchain.info/ )
-15. [B网地址 https://bittrex.com/ 一个区块链资产交易平台](https://bittrex.com/)
+15. [B网地址 https://bittrex.com/ 传说中的B网](https://bittrex.com/)
