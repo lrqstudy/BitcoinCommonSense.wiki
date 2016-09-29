@@ -1,5 +1,5 @@
 
-0. 如果你觉得我的东西帮到你不少，欢迎打赏btc 13SL5sUcyqDH567MMwnBsyen36dL1RqMxo
+0. 欢迎给我打赏打赏btc 13SL5sUcyqDH567MMwnBsyen36dL1RqMxo
 1. [P网https://www.poloniex.com/](https://www.poloniex.com/),全球最大的区块链资产交易平台
 2. [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘
 3. [云币网https://yunbi.com](https://yunbi.com),国内靠谱的区块链资产交易及资讯平台
