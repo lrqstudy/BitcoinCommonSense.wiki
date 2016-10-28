@@ -1,8 +1,8 @@
 
 0. 欢迎给我打赏打赏btc 13SL5sUcyqDH567MMwnBsyen36dL1RqMxo
-1. [P网https://www.poloniex.com/](https://www.poloniex.com/),全球最大的区块链资产交易平台
-2. [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘
-3. [云币网https://yunbi.com](https://yunbi.com),国内靠谱的区块链资产交易及资讯平台
+1. [云币网https://yunbi.com](https://yunbi.com),国内靠谱的区块链资产交易及资讯平台
+2. [P网https://www.poloniex.com/](https://www.poloniex.com/),全球最大的区块链资产交易平台
+3. [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘
 4. [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息
 5. [科学上网（收费）](https://yunticloud.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它
 6. [比特头条 http://www.bitett.com/](http://www.bitett.com/) 国内比特币及区块链资讯平台
