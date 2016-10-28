@@ -1,9 +1,7 @@
 ## 1. 常用的交易平台
 
-1.1 [云币网 https://yunbi.com](https://yunbi.com) 国内靠谱的区块链资产交易及资讯平台
-
-1.2 [P网 https://www.poloniex.com/](https://www.poloniex.com/) 全球最大的区块链资产交易平台
-
+1.1 [云币网 https://yunbi.com](https://yunbi.com) 国内靠谱的区块链资产交易及资讯平台    
+1.2 [P网 https://www.poloniex.com/](https://www.poloniex.com/) 全球最大的区块链资产交易平台    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/) 来自美国的一个区块链资产交易所
 
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)
