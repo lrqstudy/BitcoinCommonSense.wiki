@@ -13,7 +13,7 @@
 2.4 [比特头条 http://www.bitett.com/](http://www.bitett.com/) 国内比特币及区块链资讯平台    
 2.5 [赵余同学的区块链项目翻译知乎专栏https://www.zhihu.com/people/johnnyzhao](https://www.zhihu.com/people/johnnyzhao)    
 2.6 [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘     
-2.7 我的个人微信公众号：liberal_arts_it，写些关于区块链的文章，持续学习中    
+2.7 我的个人微信公众号：liberal_arts_it，写些关于区块链的文章，持续学习中，对本文内容有疑问或建议的，欢迎后台联系我    
 2.8 [精通比特币中文版书籍http://zhibimo.com/read/wang-miao/mastering-bitcoin/](http://zhibimo.com/read/wang-miao/mastering-bitcoin/)，介绍比特币及区块链的原理及技术细节     
 2.9 DGD,ETH,SC(sia)等区块链资产信息,可以通过 http://coinmarketcap.com/ 这个平台找到对应区块链资产相关介绍及官网链接     
  
@@ -25,4 +25,4 @@
 ## 4. 其他
 
 4.1 [科学上网（收费）](https://yunticloud.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它    
-4.2 [比特币银行及币付宝 https://www.bifubao.com/](https://www.bifubao.com) 比特币银行,可自行操作转入bitcoinsand获取利息    
+4.2 [比特币银行及币付宝 https://www.bifubao.com/](https://www.bifubao.com) 比特币银行,可自行操作转入bitcoinsand获取利息  
