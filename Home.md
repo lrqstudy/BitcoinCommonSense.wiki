@@ -21,7 +21,7 @@
 
 3.1 [比特币交易记录查询网址https://blockchain.info/ ](https://blockchain.info/ )     
 3.2 [以太坊区块及交易记录查询网站https://etherscan.io/](https://etherscan.io/),DGD,ETH,1ST等基于以太坊开发的区块链资产均可    
-3.3 [zcash区块及算力查询https://explorer.zcha.in](https://explorer.zcha.in)
+3.3 [zcash区块及算力查询https://explorer.zcha.in](https://explorer.zcha.in)      
 3.4 [zcash挖矿](http://zcash.flypool.org/)
 ## 4. 其他
 
