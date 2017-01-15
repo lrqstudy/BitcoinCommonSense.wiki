@@ -23,6 +23,7 @@
 3.2 [以太坊区块及交易记录查询网站https://etherscan.io/](https://etherscan.io/),DGD,ETH,1ST等基于以太坊开发的区块链资产均可    
 3.3 [zcash区块及算力查询https://explorer.zcha.in](https://explorer.zcha.in)      
 3.4 [zcash挖矿http://zcash.flypool.org/](http://zcash.flypool.org/)
+3.5 [比特币算力查询地址https://blockchain.info/zh-cn/stats](https://blockchain.info/zh-cn/stats)
 ## 4. 其他
 
 4.1 [科学上网（收费）](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它    
