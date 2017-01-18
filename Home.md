@@ -24,7 +24,7 @@
 3.3 [zcash区块及算力查询https://explorer.zcha.in](https://explorer.zcha.in)      
 3.4 [zcash挖矿http://zcash.flypool.org/](http://zcash.flypool.org/)      
 3.5 [比特币算力查询地址https://blockchain.info/zh-cn/stats](https://blockchain.info/zh-cn/stats)     
-3.6 [zmc挖矿收益及算力查询http://zcash.flypool.org/miners/t1JE5Dmr6DprTN4emsduvcFEqzB8NYMGLoo]（http://zcash.flypool.org/miners/t1JE5Dmr6DprTN4emsduvcFEqzB8NYMGLoo）
+3.6 [zmc挖矿收益及算力查询] （http://zcash.flypool.org/miners/t1JE5Dmr6DprTN4emsduvcFEqzB8NYMGLoo）
 ## 4. 其他
 
 4.1 [科学上网（收费）](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它    
