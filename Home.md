@@ -27,7 +27,7 @@
 3.6 [zmc挖矿收益及算力公开](http://zcash.flypool.org/miners/t1JE5Dmr6DprTN4emsduvcFEqzB8NYMGLoo)
 ## 4. 其他
 
-4.1 [科学上网（收费）](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它    
+4.1 [科学上网（收费）http://tzstores.com/?r=bdd7b87a604a3b6d](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它    
 4.2 [比特币银行及币付宝 https://www.bifubao.com/](https://www.bifubao.com) 比特币银行,可自行操作转入bitcoinsand获取利息  
 4.3 [天眼查 http://www.tianyancha.com/](http://www.tianyancha.com/) 查询全国企业的公开信息   
 4.4 [我的优酷自频道地址 http://i.youku.com/lrqstudy] (http://i.youku.com/lrqstudy) 给新人录制了一些基础操作视频，需要的请自取
