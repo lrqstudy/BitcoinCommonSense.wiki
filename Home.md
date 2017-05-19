@@ -4,6 +4,7 @@
 1.2 [P网 https://www.poloniex.com/](https://www.poloniex.com/) 全球最大的区块链资产交易平台    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
+1.5 中国场外比特币交易平台: 币信,币看,比特派,亲测可用
        
 ## 2. 资讯平台及知识获取
 
