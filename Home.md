@@ -32,3 +32,4 @@
 4.2 [比特币银行及币付宝 https://www.bifubao.com/](https://www.bifubao.com) 比特币银行,可自行操作转入bitcoinsand获取利息  
 4.3 [天眼查 http://www.tianyancha.com/](http://www.tianyancha.com/) 查询全国企业的公开信息   
 4.4 [我的优酷自频道地址 http://i.youku.com/lrqstudy] (http://i.youku.com/lrqstudy) 给新人录制了一些基础操作视频，需要的请自取
+4.5 个人有一个小密圈: 比特智翼 ,大家有任何操作上的问题可以去小密圈提问
