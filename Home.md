@@ -9,15 +9,15 @@
        
 ## 2. 资讯平台及知识获取
 2.0 个人有一个小密圈,主讲数字货币如何操作及各种交易平台的使用,[比特智翼http://t.xiaomiquan.com/buzFi2F](http://t.xiaomiquan.com/buzFi2F)     
-2.1 行情获取软件sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置    
-2.2 老猫的微信公众号：猫说（laomaogulu），关于区块链和市场行情分析文章     
+2.1 行情获取软件sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置及语音价格提醒
+2.2 老猫的微信公众号：猫说（laomaogulu），关于区块链和市场行情分析文章,还有一个小密圈,具体的自己找
 2.3 [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息    
 2.4 [比特头条 http://www.bitett.com/](http://www.bitett.com/) 国内比特币及区块链资讯平台    
 2.5 [赵余同学的区块链项目翻译知乎专栏https://www.zhihu.com/people/johnnyzhao](https://www.zhihu.com/people/johnnyzhao)    
 2.6 [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘     
 2.7 我的个人微信公众号：文科僧的IT之路(liberal_arts_it)，写些关于区块链的文章，持续学习中，对本文内容有疑问或建议的，欢迎联系我    
 2.8 [精通比特币中文版书籍http://zhibimo.com/read/wang-miao/mastering-bitcoin/](http://zhibimo.com/read/wang-miao/mastering-bitcoin/)，介绍比特币及区块链的原理及技术细节     
-2.9 DGD,ETH,SC(sia)等区块链资产信息,可以通过 http://coinmarketcap.com/ 这个平台找到对应区块链资产相关介绍及官网链接     
+2.9 DGD,ETH,SC(sia),GNT,REP,BTS等区块链资产信息,可以通过 http://coinmarketcap.com/ 这个平台找到对应区块链资产相关介绍及官网链接     
  
 ## 3. 公开交易信息查询
 
