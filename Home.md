@@ -4,7 +4,7 @@
 1.2 [P网 https://www.poloniex.com/](https://www.poloniex.com/) 全球最大的区块链资产交易平台    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
-1.5 中国场外比特币交易平台: 币信(bixin.com),币看(bitkan.com),比特派(bitpie.com),亲测可用
+1.5 中国场外比特币交易平台: 币信(bixin.com),币看(bitkan.com),比特派(bitpie.com),亲测可用   
 1.6 更多的交易平台,可参看sosobtc.com
        
 ## 2. 资讯平台及知识获取
@@ -27,6 +27,7 @@
 3.4 [zcash挖矿http://zcash.flypool.org/](http://zcash.flypool.org/)      
 3.5 [比特币算力查询地址https://blockchain.info/zh-cn/stats](https://blockchain.info/zh-cn/stats)     
 3.6 [zmc挖矿收益及算力公开](http://zcash.flypool.org/miners/t1JE5Dmr6DprTN4emsduvcFEqzB8NYMGLoo)
+
 ## 4. 其他
 
 4.1 [科学上网（收费）http://tzstores.com/?r=bdd7b87a604a3b6d](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它    
