@@ -5,6 +5,7 @@
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
 1.5 中国场外比特币交易平台: 币信(bixin.com),币看(bitkan.com),比特派(bitpie.com),亲测可用
+1.6 更多的交易平台,可参看sosobtc.com
        
 ## 2. 资讯平台及知识获取
 2.0 个人有一个小密圈,主讲数字货币如何操作及各种交易平台的使用,[比特智翼http://t.xiaomiquan.com/buzFi2F](http://t.xiaomiquan.com/buzFi2F)     
