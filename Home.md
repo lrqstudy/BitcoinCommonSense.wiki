@@ -6,13 +6,14 @@
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
 1.5 中国场外比特币交易平台: 币信(bixin.com),币看(bitkan.com),比特派(bitpie.com),亲测可用   
 1.6 更多的交易平台,可参看sosobtc.com
+
        
 ## 2. 资讯平台及知识获取
 2.0 个人有一个小密圈,主讲数字货币如何操作及各种交易平台的使用,[比特智翼http://t.xiaomiquan.com/buzFi2F](http://t.xiaomiquan.com/buzFi2F)     
 2.1 行情获取软件sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置及语音价格提醒   
 2.2 老猫的微信公众号：猫说（laomaogulu），关于区块链和市场行情分析文章,还有一个小密圈,去公号里找
 2.3 [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息    
-2.4 [比特头条 http://www.bitett.com/](http://www.bitett.com/) 国内比特币及区块链资讯平台    
+2.4 [巴比特http://8btc.com/](http://8btc.com/) 国内比特币及区块链资讯平台    
 2.5 [赵余同学的区块链项目翻译知乎专栏https://www.zhihu.com/people/johnnyzhao](https://www.zhihu.com/people/johnnyzhao)    
 2.6 [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘     
 2.7 我的个人微信公众号：文科僧的IT之路(liberal_arts_it)，写些关于区块链的文章，持续学习中，对本文内容有疑问或建议的，欢迎联系我    
