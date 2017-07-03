@@ -11,7 +11,7 @@
 ## 2. 资讯平台及知识获取
 2.0 个人有一个小密圈,主讲数字货币如何操作及各种交易平台的使用,[币圈兵器谱http://t.xiaomiquan.com/buzFi2F](http://t.xiaomiquan.com/buzFi2F)     
 2.1 行情获取软件sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置及语音价格提醒   
-2.2 老猫的微信公众号：猫说（laomaogulu），关于区块链和市场行情分析文章,还有一个小密圈,去公号里找
+2.2 老猫的微信公众号：猫说（laomaogulu），关于区块链和市场行情分析文章,还有一个小密圈,去公号里找    
 2.3 [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息    
 2.4 [巴比特http://8btc.com/](http://8btc.com/) 国内比特币及区块链资讯平台    
 2.5 我自己写一个区块链资产模拟交易平台[btctts.com](btctts.com)   
