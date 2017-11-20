@@ -1,10 +1,10 @@
 #  0. 前言
 本来这个链接刚开始是只在 BCA 俱乐部(前身是比特币生存指南群)的小伙伴用的,后来决定公开了,这个行业还在向前发展,
-希望这个攻略能够帮到大家.
+希望这个攻略能够帮到大家. 极力推荐白话区块链 hellobtc 这个公众号
 
 ## 1. 常用的交易平台
 
-1.1 [云币网 https://yunbi.com](https://yunbi.com) 国内靠谱的区块链资产交易及资讯平台    
+1.1 [币安 https://binance.com](https://binance.com) 国内靠谱的区块链资产交易及资讯平台    
 1.2 [P网 https://www.poloniex.com/](https://www.poloniex.com/) 全球最大的区块链资产交易平台    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
