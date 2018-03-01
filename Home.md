@@ -4,20 +4,18 @@
 
 ## 1. 常用的交易平台
 
-1.1 [币安 https://binance.com](https://binance.com) 国内靠谱的区块链资产交易及资讯平台    
-1.2 [P网 https://www.poloniex.com/](https://www.poloniex.com/) 全球最大的区块链资产交易平台    
+1.1 [币安 https://www.binance.com/?ref=10063877](https://www.binance.com/?ref=10063877) 币安    
+1.2 [bigone https://big.one/](https://www.poloniex.com/) bigone    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
-1.5 中国场外比特币交易平台: 币信(bixin.com),币看(bitkan.com),比特派(bitpie.com),亲测可用   
-1.6 更多的交易平台,可参看sosobtc.com
-
+1.5 场外交易平台OTCBTC[otcbtc](https://otcbtc.com/referrals/LRQSTUDY8)  https://otcbtc.com/referrals/LRQSTUDY8 
        
 ## 2. 资讯平台及知识获取
-2.1 行情获取软件sosobtc(搜搜比特币),包括各大交易平台及币种信息,支持自定义配置及语音价格提醒   
+2.1 白话区块链（hellobtc)公众号及官网 hellobtc.com  
 2.2 老猫的微信公众号：猫说（laomaogulu），关于区块链和市场行情分析文章,还有一个小密圈,去公号里找    
 2.3 [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息    
 2.4 [巴比特http://8btc.com/](http://8btc.com/) 国内比特币及区块链资讯平台    
-2.5 我自己写一个区块链资产模拟交易平台[btctts.com](btctts.com)   
+2.5 我自己写一个区块链资产模拟交易平台[quxieyi.com](quxieyi.com)   
 2.6 [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘     
 2.7 我的个人微信公众号：文科僧的IT之路(liberal_arts_it)，写些关于区块链的文章    
 2.8 [精通比特币中文版书籍http://zhibimo.com/read/wang-miao/mastering-bitcoin/](http://zhibimo.com/read/wang-miao/mastering-bitcoin/)，介绍比特币及区块链的原理及技术细节     
@@ -30,11 +28,8 @@
 3.3 [zcash区块及算力查询https://explorer.zcha.in](https://explorer.zcha.in)      
 3.4 [zcash挖矿http://zcash.flypool.org/](http://zcash.flypool.org/)      
 3.5 [比特币算力查询地址https://blockchain.info/zh-cn/stats](https://blockchain.info/zh-cn/stats)     
-3.6 [zmc挖矿收益及算力公开](http://zcash.flypool.org/miners/t1JE5Dmr6DprTN4emsduvcFEqzB8NYMGLoo)
 
 ## 4. 其他
 
-4.1 [科学上网（收费）http://tzstores.com/?r=bdd7b87a604a3b6d](http://tzstores.com/?r=bdd7b87a604a3b6d),发现有些网站打不开，你可能会需要它    
-4.2   
-4.3 [天眼查 http://www.tianyancha.com/](http://www.tianyancha.com/) 查询全国企业的公开信息   
-4.4 [区块链行业新人操作视频集 http://v.qq.com/vplus/a37aa95440d802e9bcfe344f11a106c5] (http://v.qq.com/vplus/a37aa95440d802e9bcfe344f11a106c5) 给新人录制了一些基础操作视频，需要的请自取
+4.1 [天眼查 http://www.tianyancha.com/](http://www.tianyancha.com/) 查询全国企业的公开信息   
+4.2 [区块链行业新人操作视频集 http://v.qq.com/vplus/a37aa95440d802e9bcfe344f11a106c5] (http://v.qq.com/vplus/a37aa95440d802e9bcfe344f11a106c5) 给新人录制了一些基础操作视频，需要的请自取
