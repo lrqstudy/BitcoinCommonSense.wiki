@@ -8,7 +8,7 @@
 1.2 [bigone https://big.one/](https://www.poloniex.com/) bigone    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
-1.5 场外交易平台OTCBTC[otcbtc](https://otcbtc.com/referrals/LRQSTUDY8)  https://otcbtc.com/referrals/LRQSTUDY8 
+1.5 [人民币购买数字货币平台otcbtc](https://otcbtc.com/referrals/LRQSTUDY8)  https://otcbtc.com/referrals/LRQSTUDY8 
        
 ## 2. 资讯平台及知识获取
 2.1 白话区块链（hellobtc)公众号及官网 hellobtc.com  
