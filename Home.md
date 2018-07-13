@@ -1,13 +1,14 @@
 #  0. 前言
 本来这个链接刚开始是只在 BCA 俱乐部(前身是比特币生存指南群)的小伙伴用的,后来决定公开了,这个行业还在向前发展,
-希望这个攻略能够帮到大家. 极力推荐白话区块链 hellobtc 这个公众号
+希望这个攻略能够帮到大家. 里面提到的平台仅仅是我个人使用的，不做任何安全性或者投资性的建议和保证，只是告诉大家有这个渠道，
+关于获取区块链的知识，推荐白话区块链 hellobtc 这个公众号
 
 ## 1. 常用的交易平台
 
 1.1 [币安 https://www.binance.com/?ref=10063877](https://www.binance.com/?ref=10063877) 币安    
-1.2 [bigone https://big.one/](https://www.poloniex.com/) bigone    
+1.2 [火币网地址](https://www.huobi.br.com/zh-cn/topic/invited/?invite_code=8q3a3) 火币网地址    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
-1.4 [bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
+1.4 [期货平台bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
 1.5 [人民币购买数字货币平台otcbtc](https://otcbtc.com/referrals/LRQSTUDY8)  https://otcbtc.com/referrals/LRQSTUDY8 
 1.6 [购买迅雷链克的地址https://www.66otc.com/register?ref=MpypwzGOdJ] https://www.66otc.com/register?ref=MpypwzGOdJ
  
@@ -16,7 +17,7 @@
 2.2 老猫的微信公众号：猫说（laomaogulu），关于区块链和市场行情分析文章,还有一个小密圈,去公号里找    
 2.3 [http://coinmarketcap.com/](http://coinmarketcap.com/),区块链资产市值及排名信息    
 2.4 [巴比特http://8btc.com/](http://8btc.com/) 国内比特币及区块链资讯平台    
-2.5 我自己写一个区块链资产模拟交易平台[quxieyi.com](quxieyi.com)   
+2.5 非小号[https://www.feixiaohao.com/](https://www.feixiaohao.com/)   
 2.6 [bitcointalk.org](https://bitcointalk.org/) 一个ico及区块链资产信息的论坛,需要一定的英文,机会自己发掘     
 2.7 我的个人微信公众号：文科僧的IT之路(liberal_arts_it)，写些关于区块链的文章    
 2.8 [精通比特币中文版书籍http://zhibimo.com/read/wang-miao/mastering-bitcoin/](http://zhibimo.com/read/wang-miao/mastering-bitcoin/)，介绍比特币及区块链的原理及技术细节     
