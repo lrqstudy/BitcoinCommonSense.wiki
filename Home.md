@@ -10,7 +10,7 @@
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [期货平台bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
 1.5 [人民币购买数字货币平台otcbtc](https://otcbtc.com/referrals/LRQSTUDY8)  https://otcbtc.com/referrals/LRQSTUDY8 
-1.6 [购买迅雷链克的地址https://www.66otc.com/register?ref=MpypwzGOdJ] https://www.66otc.com/register?ref=MpypwzGOdJ
+1.6 [购买迅雷链克的地址] https://www.66otc.com/register?ref=MpypwzGOdJ
  
 ## 2. 资讯平台及知识获取
 2.1 白话区块链（hellobtc)公众号及官网 hellobtc.com  
