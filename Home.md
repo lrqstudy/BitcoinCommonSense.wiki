@@ -9,7 +9,7 @@
 1.2 [火币网地址](https://www.huobi.br.com/zh-cn/topic/invited/?invite_code=8q3a3) 火币网地址    
 1.3 [B网地址 https://bittrex.com/](https://bittrex.com/)     
 1.4 [期货平台bitmex https://www.bitmex.com/] (https://www.bitmex.com/)    
-1.5 [人民币购买数字货币平台otcbtc](https://otcbtc.com/referrals/LRQSTUDY8)  https://otcbtc.com/referrals/LRQSTUDY8 
+1.5 [人民币购买数字货币平台otcbtc](https://otcbtc.com/referrals/LRQSTUDY8)  https://otcbtc.com/referrals/LRQSTUDY8    
 1.6 [购买迅雷链克的地址] https://www.66otc.com/register?ref=MpypwzGOdJ
  
 ## 2. 资讯平台及知识获取
